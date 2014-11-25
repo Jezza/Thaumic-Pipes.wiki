@@ -1,0 +1,17 @@
+# All Downloads  
+
+**Latest** for **1.7.10** - v1.1.00 - [DropBox](http://bit.ly/1tAdFz9) - [MediaFire](http://bit.ly/1yRVUtL)  
+**Latest** for **1.7.2** - v1.0.03 - [DropBox]() - [MediaFire](http://bit.ly/1tAdFz9)  
+**Latest** for **1.6.4** - v0.3.0 - [DropBox]() - [MediaFire](http://bit.ly/11SsMrW)  
+
+## 1.7.10
+v1.1.00 - [DropBox](http://bit.ly/1xXrXLI) - [MediaFire](http://bit.ly/1rbkUNH)
+
+## 1.7.2
+v1.0.03 - [DropBox](bit.ly/1rb3HUB) - [MediaFire](http://bit.ly/1uTYWhR)  
+v1.0.02 - [DropBox](bit.ly/1rbeMF2) - [MediaFire](http://bit.ly/1tgD6QU)  
+v1.0.01 - [DropBox](bit.ly/1tgCPxC) - [MediaFire](http://bit.ly/1y8Q5IR)  
+v1.0.00 - [DropBox](bit.ly/1zUQ0J3) - [MediaFire](http://bit.ly/1HEt6e7)  
+
+## 1.6.4
+v0.3.00 - [DropBox](bit.ly/11SsMrW) - [MediaFire](bit.ly/1uBDCZk) 
