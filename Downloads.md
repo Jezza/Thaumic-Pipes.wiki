@@ -3,11 +3,12 @@
 
 For **v1.1.00 and later**, you're going to need [**OmnisCore**](https://github.com/Jezzadabomb338/OmnisCore/wiki/Downloads)  
 
-**Latest for 1.7.10** - v1.1.00 - [DropBox](bit.ly/1xXrXLI) - [MediaFire](bit.ly/1rbkUNH)  
+**Latest for 1.7.10** - v1.1.01 - [DropBox](bit.ly/1zsOXiO) - [MediaFire](bit.ly/1pluUTp)  
 **Latest for 1.7.2** - v1.0.03 - [DropBox](bit.ly/1rb3HUB) - [MediaFire](http://bit.ly/1tAdFz9)  
 **Latest for 1.6.4** - v0.3.0 - [DropBox](bit.ly/11SsMrW) - [MediaFire](http://bit.ly/11SsMrW)  
 
 ## 1.7.10
+**v1.1.01** - [DropBox](bit.ly/1zsOXiO) - [MediaFire](bit.ly/1pluUTp)
 **v1.1.00** - [DropBox](http://bit.ly/1xXrXLI) - [MediaFire](http://bit.ly/1rbkUNH)
 
 ## 1.7.2
