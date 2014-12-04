@@ -1,5 +1,4 @@
 # All Downloads  
-**You can thank my [Patreons](http://www.patreon.com/Jezza) for no ads!**  
 
 For **v1.1.00 and later**, you're going to need [**OmnisCore**](https://github.com/Jezzadabomb338/OmnisCore/wiki/Downloads)  
 
