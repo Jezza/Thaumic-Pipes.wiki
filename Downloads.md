@@ -1,8 +1,5 @@
 # All Downloads  
 
-######**As a side-note;** I'm going to be working quite solidly on real life for a couple of weeks, I'll remove this when I return.
-######(This means no updates, apologies for the inconvenience.)
-
 For **v1.1.00 and later**, you're going to need [**OmnisCore**](https://github.com/Jezzadabomb338/OmnisCore/wiki/Downloads) and [**ForgeMultipart**](http://files.minecraftforge.net/ForgeMultipart/)
 
 **Latest for 1.7.10** - v1.1.04b - [DropBox](http://bit.ly/1wEm93u)  
